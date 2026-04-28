@@ -1,0 +1,10 @@
+C:\Users\anahi\OneDrive\Desktop\Tareas\frmtiempo\frmtiempo\bin\Debug\frmtiempo.exe.config
+C:\Users\anahi\OneDrive\Desktop\Tareas\frmtiempo\frmtiempo\bin\Debug\frmtiempo.exe
+C:\Users\anahi\OneDrive\Desktop\Tareas\frmtiempo\frmtiempo\bin\Debug\frmtiempo.pdb
+C:\Users\anahi\OneDrive\Desktop\Tareas\frmtiempo\frmtiempo\obj\Debug\frmtiempo.csproj.AssemblyReference.cache
+C:\Users\anahi\OneDrive\Desktop\Tareas\frmtiempo\frmtiempo\obj\Debug\frmtiempo.Form1.resources
+C:\Users\anahi\OneDrive\Desktop\Tareas\frmtiempo\frmtiempo\obj\Debug\frmtiempo.Properties.Resources.resources
+C:\Users\anahi\OneDrive\Desktop\Tareas\frmtiempo\frmtiempo\obj\Debug\frmtiempo.csproj.GenerateResource.cache
+C:\Users\anahi\OneDrive\Desktop\Tareas\frmtiempo\frmtiempo\obj\Debug\frmtiempo.csproj.CoreCompileInputs.cache
+C:\Users\anahi\OneDrive\Desktop\Tareas\frmtiempo\frmtiempo\obj\Debug\frmtiempo.exe
+C:\Users\anahi\OneDrive\Desktop\Tareas\frmtiempo\frmtiempo\obj\Debug\frmtiempo.pdb
